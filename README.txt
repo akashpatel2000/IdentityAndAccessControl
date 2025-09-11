@@ -1,6 +1,6 @@
 Author: Akash Patel NetID:(ahp79)
 
-This portal program is made in python3
+This portal program is made in python3. The program acts as an Active Directory type access and authentication management which allows various users to have access over various domains.
 
 Compile and run instructions:
   1. Save the file as "portal.py" into an EMPTY directory (NOTE: make sure its NOT saved as portal-4.py "-4" at the end was added by canvas because that was my 4th submission )
