@@ -399,11 +399,11 @@ else:
 
     elif (function == 'TypeInfo'):
 
-        if(totalArguments == 3 and findType(argv[2]) == -1):
-            print("Error: type does not exist")
-
-        elif(totalArguments == 3 and argv[2] == ''):
+        if(totalArguments == 3 and argv[2] == ''):
             print("Error: missing type")
+
+        elif(totalArguments == 3 and findType(argv[2]) == -1):
+            print("Error: type does not exist")
 
         elif (totalArguments == 3 and findType(argv[2]) != -1):
             typeInfo(findType(argv[2]))
